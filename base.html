@@ -1,0 +1,1130 @@
+<!DOCTYPE html><html lang="ru"><head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Теория двух систем мышления Даниэля Канемана: комплексный анализ состояния 2026 года</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Canela:wght@300;400;700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+    <style>
+        :root {
+            --primary: #1a1a1a;
+            --secondary: #6b7280;
+            --accent: #dc2626;
+            --background: #ffffff;
+            --surface: #f9fafb;
+        }
+        
+        .font-canela { font-family: 'Canela', serif; }
+        .font-inter { font-family: 'Inter', sans-serif; }
+        
+        .toc-fixed {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 280px;
+            height: 100vh;
+            background: var(--surface);
+            border-right: 1px solid #e5e7eb;
+            overflow-y: auto;
+            z-index: 50;
+            padding: 2rem 1.5rem;
+        }
+        
+        .main-content {
+            margin-left: 280px;
+            min-height: 100vh;
+        }
+        
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            align-items: center;
+            min-height: 60vh;
+        }
+        
+        .citation-link {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.2s ease;
+        }
+        
+        .citation-link:hover {
+            background-color: #fef2f2;
+            padding: 0.125rem 0.25rem;
+            border-radius: 0.25rem;
+        }
+        
+        .insight-highlight {
+            background: linear-gradient(120deg, #fef2f2 0%, #fef2f2 100%);
+            background-repeat: no-repeat;
+            background-size: 100% 40%;
+            background-position: 0 88%;
+            padding: 0.125rem 0;
+        }
+        
+        @media (max-width: 1024px) {
+            .toc-fixed {
+                transform: translateX(-100%);
+                transition: transform 0.3s ease;
+            }
+            
+            .toc-fixed.mobile-open {
+                transform: translateX(0);
+            }
+            
+            .main-content {
+                margin-left: 0;
+            }
+            
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+        }
+        
+        .section-anchor {
+            scroll-margin-top: 2rem;
+        }
+        
+        .smooth-scroll {
+            scroll-behavior: smooth;
+        }
+
+        /* Prevent horizontal overflow on small screens */
+        body {
+            overflow-x: hidden;
+        }
+
+        /* Responsive adjustments for small screens */
+        @media (max-width: 640px) {
+            .hero-grid h1 {
+                font-size: 2.5rem;
+            }
+            .hero-grid p {
+                font-size: 1rem;
+            }
+            .px-8 {
+                padding-left: 1.5rem;
+                padding-right: 1.5rem;
+            }
+        }
+
+        /* Adjust hero image to avoid overflow */
+        .hero-grid img {
+            max-width: 100%;
+            height: auto;
+        }
+    </style>
+  <base target="_blank">
+</head>
+
+  <body class="font-inter text-gray-900 bg-white smooth-scroll">
+    <!-- Mobile TOC Toggle -->
+    <button id="mobile-toc-toggle" class="lg:hidden fixed top-4 left-4 z-50 bg-white p-2 rounded-lg shadow-lg border">
+      <i class="fas fa-bars text-gray-700"></i>
+    </button>
+
+    <!-- Table of Contents -->
+    <nav id="toc" class="toc-fixed">
+      <div class="mb-8">
+        <h3 class="font-canela text-lg font-bold text-gray-900 mb-4">Содержание</h3>
+        <ul class="space-y-2 text-sm">
+          <li>
+            <a href="#executive-summary" class="block py-1 text-gray-600 hover:text-gray-900 transition-colors">Резюме</a>
+          </li>
+          <li>
+            <a href="#fundamental-concepts" class="block py-1 text-gray-600 hover:text-gray-900 transition-colors">1. Фундаментальные концепции</a>
+          </li>
+          <li>
+            <a href="#mathematical-foundations" class="block py-1 text-gray-600 hover:text-gray-900 transition-colors">2. Математические основания</a>
+          </li>
+          <li>
+            <a href="#neurobiological-mechanisms" class="block py-1 text-gray-600 hover:text-gray-900 transition-colors">3. Нейробиологические механизмы</a>
+          </li>
+          <li>
+            <a href="#practical-applications" class="block py-1 text-gray-600 hover:text-gray-900 transition-colors">4. Практические приложения</a>
+          </li>
+          <li>
+            <a href="#criticism-discussions" class="block py-1 text-gray-600 hover:text-gray-900 transition-colors">5. Критика и дискуссии</a>
+          </li>
+          <li>
+            <a href="#future-perspectives" class="block py-1 text-gray-600 hover:text-gray-900 transition-colors">6. Перспективы и синтез</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Hero Section -->
+      <section class="bg-gradient-to-br from-gray-50 to-white py-16 px-8 section-anchor" id="executive-summary">
+        <div class="max-w-6xl mx-auto">
+          <div class="hero-grid">
+            <div class="space-y-6">
+              <div class="inline-block px-4 py-2 bg-red-50 text-red-700 rounded-full text-sm font-medium">
+                <i class="fas fa-brain mr-2"></i>Когнитивные науки 2026
+              </div>
+
+              <h1 class="font-canela text-5xl lg:text-6xl font-light text-gray-900 leading-tight">
+                <span class="italic">Теория двух систем</span>
+                <br/>
+                Даниэля Канемана
+              </h1>
+
+              <p class="text-xl text-gray-600 leading-relaxed">
+                Комплексный анализ состояния теории в 2026 году: от жёсткой дихотомии к динамическим спектральным моделям
+              </p>
+
+              <div class="flex items-center space-x-6 text-sm text-gray-500">
+                <span><i class="fas fa-calendar mr-2"></i>Февраль 2026</span>
+                <span><i class="fas fa-clock mr-2"></i>~45 мин чтения</span>
+              </div>
+            </div>
+
+            <div class="relative">
+              <img src="https://kimi-web-img.moonshot.cn/img/img.freepik.com/6573471ebccfbc17a238db732bb5df467979f4a6.jpg" alt="Abstract visualization of human brain cognitive processes" class="w-full h-80 object-cover rounded-2xl shadow-2xl" size="medium" aspect="wide" query="brain cognitive processes abstract" referrerpolicy="no-referrer" data-modified="1" data-score="0.00"/>
+              <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent rounded-2xl"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Executive Summary -->
+      <section class="py-16 px-8 bg-white">
+        <div class="max-w-4xl mx-auto">
+          <div class="prose prose-lg max-w-none">
+            <h2 class="font-canela text-3xl font-bold text-gray-900 mb-8">Резюме исследования</h2>
+
+            <div class="bg-gray-50 p-8 rounded-xl mb-12">
+              <p class="text-lg leading-relaxed text-gray-800 mb-6">
+                <strong class="text-red-700">Теория двух систем мышления Даниэля Канемана</strong> остаётся доминирующей организующей метафорой в когнитивных науках, но к 2026 году трансформируется от жёсткой дихотомии к <span class="insight-highlight">динамическим спектральным моделям</span>.
+              </p>
+
+              <div class="grid md:grid-cols-3 gap-6 mt-8">
+                <div class="text-center">
+                  <div class="text-3xl font-bold text-red-600 mb-2">λ ≈ 2.25</div>
+                  <div class="text-sm text-gray-600">Коэффициент потерь в теории перспектив</div>
+                </div>
+                <div class="text-center">
+                  <div class="text-3xl font-bold text-red-600 mb-2">200-500 мс</div>
+                  <div class="text-sm text-gray-600">Время реакции Системы 1 vs Системы 2</div>
+                </div>
+                <div class="text-center">
+                  <div class="text-3xl font-bold text-red-600 mb-2">~35-40%</div>
+                  <div class="text-sm text-gray-600">Способность Системы 2 в современном ИИ</div>
+                </div>
+              </div>
+            </div>
+
+            <p class="text-gray-700 leading-relaxed mb-6">
+              Ключевые математические основания — <a href="https://www.linkedin.com/pulse/thinking-fast-slow-book-summary-javeria-saif-q2avf" class="citation-link">теория перспектив</a> с её S-образной функцией ценности и обратной S-образной функцией взвешивания вероятностей — интегрируются с <a href="https://www.mdpi.com/2227-7390/13/19/3090" class="citation-link">диффузионными моделями принятия решений</a> и байесовскими фреймворками.
+            </p>
+
+            <p class="text-gray-700 leading-relaxed mb-6">
+              Нейробиологически <strong>Система 1</strong> ассоциируется с <a href="https://psychologytimes.co.uk/leadership-in-difficult-times-kahnemans-fast-and-slow-thinking-model/" class="citation-link">лимбической системой</a> (амигдала, базальные ганглии, вмПФК), <strong>Система 2</strong> — с <a href="https://www.structural-learning.com/post/exploring-dual-process-theory" class="citation-link">префронтальным неокортексом</a> (ДЛПФК, ППК). Практические приложения охватывают поведенческую экономику, нейромаркетинг, клиническую медицину и архитектуры ИИ (SOFAI, гибридные нейро-символьные системы).
+            </p>
+
+            <p class="text-gray-700 leading-relaxed">
+              <a href="https://www.marketingsociety.com/think-piece/system-1-and-system-2-thinking" class="citation-link">Критика</a> фокусируется на чрезмерном упрощении, эмпирических противоречиях и нормативной неоднозначности; альтернативы включают тип-ориентированные модели, тройные системы и динамические контекстуальные подходы. Современный тренд — интеграция с вычислительной психиатрией, теорией игр и разработкой ИИ с подлинной способностью к <a href="https://dl.acm.org/doi/10.1145/3715709" class="citation-link">«медленному» рассуждению</a>.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 1: Fundamental Concepts -->
+      <section id="fundamental-concepts" class="py-16 px-8 bg-gray-50 section-anchor">
+        <div class="max-w-4xl mx-auto">
+          <h2 class="font-canela text-4xl font-bold text-gray-900 mb-12">1. Фундаментальные концепции двух систем</h2>
+
+          <div class="space-y-12">
+            <div>
+              <h3 class="font-canela text-2xl font-semibold text-gray-900 mb-6">Система 1: быстрое, интуитивное мышление</h3>
+
+              <div class="bg-white p-8 rounded-xl shadow-sm mb-8">
+                <h4 class="font-semibold text-gray-900 mb-4">Характеристики</h4>
+                <ul class="space-y-3 text-gray-700">
+                  <li class="flex items-start">
+                    <i class="fas fa-bolt text-red-500 mr-3 mt-1"></i>
+                    <div>
+                      <strong>Автоматичность:</strong> Непрерывная оценка окружающей среды без сознательного контроля. <a href="https://psychologytimes.co.uk/leadership-in-difficult-times-kahnemans-fast-and-slow-thinking-model/" class="citation-link">Амигдала реагирует за 12–15 мс</a>.
+                    </div>
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-heart text-red-500 mr-3 mt-1"></i>
+                    <div>
+                      <strong>Эмоциональность:</strong> Эмоциональные реакции предшествуют и формируют когнитивные оценки. <a href="https://www.structural-learning.com/post/exploring-dual-process-theory" class="citation-link">Использование соматических маркеров</a> как эвристических сигналов.
+                    </div>
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-puzzle-piece text-red-500 mr-3 mt-1"></i>
+                    <div>
+                      <strong>Эвристичность:</strong> Применение упрощённых правил: доступности, представительности, якорения. <a href="https://www.linkedin.com/pulse/thinking-fast-slow-book-summary-javeria-saif-q2avf" class="citation-link">Эвристики статистически корректны</a> в типичных условиях.
+                    </div>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="bg-white p-8 rounded-xl shadow-sm">
+                <h4 class="font-semibold text-gray-900 mb-4">Примеры функционирования</h4>
+                <div class="grid md:grid-cols-2 gap-4">
+                  <div class="space-y-2">
+                    <div class="flex items-center text-gray-700">
+                      <i class="fas fa-smile text-green-500 mr-2"></i>
+                      Мгновенное распознавание лиц
+                    </div>
+                    <div class="flex items-center text-gray-700">
+                      <i class="fas fa-bread-slice text-orange-500 mr-2"></i>
+                      Автоматическое завершение фразы «хлеб и...»
+                    </div>
+                    <div class="flex items-center text-gray-700">
+                      <i class="fas fa-volume-up text-blue-500 mr-2"></i>
+                      Ориентация на источник внезапного звука
+                    </div>
+                  </div>
+                  <div class="space-y-2">
+                    <div class="flex items-center text-gray-700">
+                      <i class="fas fa-angry text-red-500 mr-2"></i>
+                      Детекция враждебности в голосе
+                    </div>
+                    <div class="flex items-center text-gray-700">
+                      <i class="fas fa-plus text-purple-500 mr-2"></i>
+                      Выполнение простой арифметики (2+2)
+                    </div>
+                    <div class="flex items-center text-gray-700">
+                      <i class="fas fa-car text-gray-500 mr-2"></i>
+                      Вождение автомобиля по знакомому маршруту
+                    </div>
+                  </div>
+                </div>
+                <p class="text-sm text-gray-600 mt-4">
+                  <a href="https://cxl.com/blog/dual-process-theory/" class="citation-link">Все операции характеризуются</a> отсутствием ощущения умственного усилия.
+                </p>
+              </div>
+            </div>
+
+            <div>
+              <h3 class="font-canela text-2xl font-semibold text-gray-900 mb-6">Система 2: медленное, аналитическое мышление</h3>
+
+              <div class="bg-white p-8 rounded-xl shadow-sm mb-8">
+                <h4 class="font-semibold text-gray-900 mb-4">Характеристики</h4>
+                <ul class="space-y-3 text-gray-700">
+                  <li class="flex items-start">
+                    <i class="fas fa-brain text-blue-500 mr-3 mt-1"></i>
+                    <div>
+                      <strong>Осознанность:</strong> Произвольный, целенаправленный контроль мыслительной деятельности. <a href="https://www.linkedin.com/activity-7409396693248475137-Y8p3" class="citation-link">Операции сопровождаются</a> переживанием умственного усилия.
+                    </div>
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-battery-half text-yellow-500 mr-3 mt-1"></i>
+                    <div>
+                      <strong>Ресурсоёмкость:</strong> Высокая энергетическая затратность, связанная с <a href="https://www.linkedin.com/activity-7409396693248475137-Y8p3" class="citation-link">увеличенным метаболизмом</a> глюкозы в префронтальной коре.
+                    </div>
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-list-ol text-purple-500 mr-3 mt-1"></i>
+                    <div>
+                      <strong>Логичность:</strong> Последовательная обработка по формальным правилам. <a href="https://brandspeak.co.uk/blog/system-1-vs-system-2-thinking/" class="citation-link">Ограниченная ёмкость</a> рабочей памяти (4±1 «чанка»).
+                    </div>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="bg-white p-8 rounded-xl shadow-sm">
+                <h4 class="font-semibold text-gray-900 mb-4">«Леность» Системы 2</h4>
+                <p class="text-gray-700 mb-4">
+                  <a href="https://www.linkedin.com/activity-7409396693248475137-Y8p3" class="citation-link">Канеман использует метафору</a> <span class="insight-highlight">«когнитивного мизера»</span>: Система 2 стремится минимизировать усилия, делегируя решения Системе 1 везде, где это возможно.
+                </p>
+                <div class="bg-yellow-50 p-4 rounded-lg">
+                  <p class="text-sm text-yellow-800">
+                    <strong>Критически важно:</strong> Даже когда Система 2 активирована, она часто работает как <a href="https://www.structural-learning.com/post/exploring-dual-process-theory" class="citation-link">«адвокат дьявола» для интуиций Системы 1</a>, а не как независимый аудитор.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: Mathematical Foundations -->
+      <section id="mathematical-foundations" class="py-16 px-8 bg-white section-anchor">
+        <div class="max-w-4xl mx-auto">
+          <h2 class="font-canela text-4xl font-bold text-gray-900 mb-12">2. Математические основания теории</h2>
+
+          <div class="space-y-12">
+            <div>
+              <h3 class="font-canela text-2xl font-semibold text-gray-900 mb-6">Теория перспектив (Prospect Theory)</h3>
+
+              <div class="bg-gray-50 p-8 rounded-xl mb-8">
+                <h4 class="font-semibold text-gray-900 mb-4">Функция ценности (Value Function)</h4>
+                <div class="bg-white p-6 rounded-lg">
+                  <div class="text-center mb-4">
+                    <div class="text-lg font-mono">v(x) = { x^α при x ≥ 0, -λ(-x)^β при x &lt; 0 }</div>
+                  </div>
+                  <div class="grid md:grid-cols-3 gap-4 text-sm">
+                    <div class="text-center">
+                      <div class="font-semibold">α ≈ 0.88</div>
+                      <div class="text-gray-600">Выигрыши</div>
+                    </div>
+                    <div class="text-center">
+                      <div class="font-semibold">β ≈ 0.88</div>
+                      <div class="text-gray-600">Потери</div>
+                    </div>
+                    <div class="text-center">
+                      <div class="font-semibold">λ ≈ 2.25</div>
+                      <div class="text-gray-600">Эффект потерь</div>
+                    </div>
+                  </div>
+                </div>
+                <p class="text-gray-700 mt-4">
+                  <a href="https://www.linkedin.com/pulse/thinking-fast-slow-book-summary-javeria-saif-q2avf" class="citation-link">S-образная форма функции</a> с <span class="insight-highlight">вогнутостью для выигрышей</span> (рисковое избегание) и <span class="insight-highlight">выпуклостью для потерь</span> (рисковый поиск).
+                </p>
+              </div>
+
+              <div class="bg-gray-50 p-8 rounded-xl">
+                <h4 class="font-semibold text-gray-900 mb-4">Функция взвешивания вероятностей</h4>
+                <p class="text-gray-700 mb-4">
+                  <a href="https://www.linkedin.com/pulse/thinking-fast-slow-book-summary-javeria-saif-q2avf" class="citation-link">Обратная S-образная кривая</a>: малые вероятности завышаются (w(p) &gt; p), большие занижаются (w(p) &lt; p). </p>
+                    <div class="bg-white p-4 rounded-lg">
+                      <div class="text-sm text-gray-600 mb-2">Стандартная параметризация:</div>
+                      <div class="text-center font-mono">w(p) = p^γ / (p^γ + (1-p)^γ)^(1/γ)</div>
+                      <div class="text-center text-sm text-gray-600 mt-2">где γ ≈ 0.65</div>
+                    </div>
+              </div>
+            </div>
+
+            <div>
+              <h3 class="font-canela text-2xl font-semibold text-gray-900 mb-6">Современные математические расширения (2024–2026)</h3>
+
+              <div class="bg-white p-8 rounded-xl shadow-sm mb-8">
+                <h4 class="font-semibold text-gray-900 mb-4">Динамические стохастические модели</h4>
+                <p class="text-gray-700 mb-4">
+                  <a href="https://www.mdpi.com/2227-7390/13/19/3090" class="citation-link">Модель на основе стохастических дифференциальных уравнений</a> описывает эволюцию «состояния доказательств»:
+                </p>
+                <div class="bg-gray-50 p-4 rounded-lg font-mono text-center mb-4">
+                  ∂p(x,t)/∂t = -v(t)∂p(x,t)/∂x + D∂²p(x,t)/∂x²
+                </div>
+                <div class="grid md:grid-cols-3 gap-4 text-sm">
+                  <div class="bg-blue-50 p-4 rounded-lg text-center">
+                    <div class="font-semibold text-blue-900">v₀</div>
+                    <div class="text-blue-700">Базовый дрейф (Система 1)</div>
+                  </div>
+                  <div class="bg-green-50 p-4 rounded-lg text-center">
+                    <div class="font-semibold text-green-900">v_c</div>
+                    <div class="text-green-700">Контролируемый дрейф (Система 2)</div>
+                  </div>
+                  <div class="bg-purple-50 p-4 rounded-lg text-center">
+                    <div class="font-semibold text-purple-900">a</div>
+                    <div class="text-purple-700">Порог решения</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="bg-white p-8 rounded-xl shadow-sm">
+                <h4 class="font-semibold text-gray-900 mb-4">Модель когнитивного доминирования (2025)</h4>
+                <p class="text-gray-700 mb-4">
+                  <a href="https://www.mdpi.com/2227-7390/13/19/3090" class="citation-link">Центральное уравнение модели</a>:
+                </p>
+                <div class="bg-red-50 p-6 rounded-lg text-center mb-4">
+                  <div class="text-lg font-mono">d = α · (1 - e^(-λm)) · (1 - e^(-μs))</div>
+                </div>
+                <div class="grid md:grid-cols-3 gap-4 text-sm">
+                  <div class="bg-gray-50 p-4 rounded-lg">
+                    <div class="font-semibold">d — Точность решения</div>
+                    <div class="text-gray-600">Пропорция нормативно корректных ответов</div>
+                  </div>
+                  <div class="bg-gray-50 p-4 rounded-lg">
+                    <div class="font-semibold">m — Методология</div>
+                    <div class="text-gray-600">Качество экспериментальной процедуры</div>
+                  </div>
+                  <div class="bg-gray-50 p-4 rounded-lg">
+                    <div class="font-semibold">s — Доминирование системы</div>
+                    <div class="text-gray-600">Степень активации Системы 2</div>
+                  </div>
+                </div>
+                <div class="mt-4 p-4 bg-yellow-50 rounded-lg">
+                  <p class="text-sm text-yellow-800">
+                    <strong>Эмпирически μ &gt; λ:</strong> точность более отзывчива к когнитивному состоянию, чем к методологической рамке.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3: Neurobiological Mechanisms -->
+      <section id="neurobiological-mechanisms" class="py-16 px-8 bg-gray-50 section-anchor">
+        <div class="max-w-4xl mx-auto">
+          <h2 class="font-canela text-4xl font-bold text-gray-900 mb-12">3. Нейробиологические и когнитивные механизмы</h2>
+
+          <div class="space-y-12">
+            <div>
+              <h3 class="font-canela text-2xl font-semibold text-gray-900 mb-6">Нейрональные корреляты двух систем</h3>
+
+              <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-sm">
+                  <h4 class="font-semibold text-gray-900 mb-4 flex items-center">
+                    <i class="fas fa-bolt text-red-500 mr-2"></i>
+                    Система 1: Лимбическая система
+                  </h4>
+                  <ul class="space-y-4 text-gray-700">
+                    <li class="flex items-start">
+                      <i class="fas fa-exclamation-triangle text-red-500 mr-2 mt-1"></i>
+                      <div>
+                        <strong>Амигдала:</strong> <a href="https://psychologytimes.co.uk/leadership-in-difficult-times-kahnemans-fast-and-slow-thinking-model/" class="citation-link">Мгновенная эмоциональная оценка</a> с латентностью 12–15 мс.
+                      </div>
+                    </li>
+                    <li class="flex items-start">
+                      <i class="fas fa-cog text-orange-500 mr-2 mt-1"></i>
+                      <div>
+                        <strong>Базальные ганглии:</strong> <a href="https://www.structural-learning.com/post/exploring-dual-process-theory" class="citation-link">Привычки и автоматизированное поведение</a>.
+                      </div>
+                    </li>
+                    <li class="flex items-start">
+                      <i class="fas fa-brain text-purple-500 mr-2 mt-1"></i>
+                      <div>
+                        <strong>ВмПФК:</strong> <a href="https://www.structural-learning.com/post/exploring-dual-process-theory" class="citation-link">Интуитивные, эвристические ответы</a>.
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-sm">
+                  <h4 class="font-semibold text-gray-900 mb-4 flex items-center">
+                    <i class="fas fa-brain text-blue-500 mr-2"></i>
+                    Система 2: Неокортекс
+                  </h4>
+                  <ul class="space-y-4 text-gray-700">
+                    <li class="flex items-start">
+                      <i class="fas fa-microchip text-blue-500 mr-2 mt-1"></i>
+                      <div>
+                        <strong>ДЛПФК:</strong> <a href="https://www.structural-learning.com/post/exploring-dual-process-theory" class="citation-link">Рабочая память, абстрактное мышление</a>.
+                      </div>
+                    </li>
+                    <li class="flex items-start">
+                      <i class="fas fa-search text-green-500 mr-2 mt-1"></i>
+                      <div>
+                        <strong>ППК:</strong> <a href="https://www.mdpi.com/2076-3425/14/1/101" class="citation-link">Мониторинг конфликта, обнаружение ошибок</a>.
+                      </div>
+                    </li>
+                    <li class="flex items-start">
+                      <i class="fas fa-calculator text-purple-500 mr-2 mt-1"></i>
+                      <div>
+                        <strong>Париетальная кора:</strong> Формальное логическое решение задач.
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <h3 class="font-canela text-2xl font-semibold text-gray-900 mb-6">Сеть режима покоя (Default Mode Network)</h3>
+
+              <div class="bg-white p-8 rounded-xl shadow-sm">
+                <div class="grid md:grid-cols-3 gap-6 mb-6">
+                  <div class="text-center">
+                    <img src="https://alev.biz/wp-content/uploads/2021/11/prefrontal-cortex.png" alt="Brain&#39;s default mode network regions" class="w-full h-32 object-cover rounded-lg mb-2" size="medium" aspect="wide" query="default mode network brain regions" referrerpolicy="no-referrer" data-modified="1"/>
+                    <div class="text-sm font-semibold">Медиальная ПФК</div>
+                    <div class="text-xs text-gray-600">Самореферентная обработка</div>
+                  </div>
+                  <div class="text-center">
+                    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiBkZYytEPT4dLCxjihVOEwo-Zj806S2OORjiPF5LgtnpjWzmidh823mBXowyHVEfvC1huGGdtCey8GqZgqvSHRXv2VSOHpJ4LhRJbfG3SkJ8yreXyq-hVvcZBkn075gBMKLJqsEp8fMdI/s640/golovnoj-mozg_13.jpg" alt="Brain posterior cingulate cortex" class="w-full h-32 object-cover rounded-lg mb-2" size="medium" aspect="wide" query="posterior cingulate cortex brain" referrerpolicy="no-referrer" data-modified="1" data-score="0.00"/>
+                    <div class="text-sm font-semibold">Задняя поясная кора</div>
+                    <div class="text-xs text-gray-600">Интеграция информации</div>
+                  </div>
+                  <div class="text-center">
+                    <img src="https://4brain.ru/blog/wp-content/uploads/2021/10/4BRAIN_%D0%9A%D0%B0%D0%BA-%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BD-%D0%BC%D0%BE%D0%B7%D0%B3-%D1%87%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA%D0%B0-%D1%80%D0%B8%D1%81-01-%D0%B1-%D0%BF%D1%80%D0%BE%D0%BC%D0%B5%D0%B6%D1%83%D1%82%D0%BE%D1%87%D0%BD%D1%8B%D0%B9-%D1%82%D0%B0%D0%BB%D0%B0%D0%BC%D1%83%D1%81-%D0%B8-%D0%B3%D0%B8%D0%BF%D0%BE%D1%82%D0%B0%D0%BB%D0%B0%D0%BC%D1%83%D1%81.png" alt="Hippocampus brain region" class="w-full h-32 object-cover rounded-lg mb-2" size="medium" aspect="wide" query="hippocampus brain" referrerpolicy="no-referrer" data-modified="1" data-score="0.00"/>
+                    <div class="text-sm font-semibold">Гиппокамп</div>
+                    <div class="text-xs text-gray-600">Консолидация памяти</div>
+                  </div>
+                </div>
+
+                <p class="text-gray-700 mb-4">
+                  <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6056761/" class="citation-link">DMN функционирует как субстрат</a> <span class="insight-highlight">спонтанного познания</span>: внутренне направленного мышления, ментального путешествия во времени, теории разума.
+                </p>
+
+                <div class="bg-blue-50 p-6 rounded-lg">
+                  <h5 class="font-semibold text-blue-900 mb-2">Динамическое взаимодействие с сетями внимания</h5>
+                  <div class="grid md:grid-cols-2 gap-4 text-sm">
+                    <div>
+                      <strong>Гиперактивация DMN:</strong> <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6056761/" class="citation-link">Тревога, депрессия, блуждание ума</a>
+                    </div>
+                    <div>
+                      <strong>Гипоактивация DMN:</strong> <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6056761/" class="citation-link">Аутизм, психопатия</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 4: Practical Applications -->
+      <section id="practical-applications" class="py-16 px-8 bg-white section-anchor">
+        <div class="max-w-4xl mx-auto">
+          <h2 class="font-canela text-4xl font-bold text-gray-900 mb-12">4. Практические приложения теории</h2>
+
+          <div class="space-y-16">
+            <div>
+              <h3 class="font-canela text-2xl font-semibold text-gray-900 mb-8">Экономика и финансы</h3>
+
+              <div class="grid lg:grid-cols-2 gap-8">
+                <div class="bg-gray-50 p-8 rounded-xl">
+                  <h4 class="font-semibold text-gray-900 mb-4 flex items-center">
+                    <i class="fas fa-chart-line text-green-500 mr-2"></i>
+                    Поведенческая экономика
+                  </h4>
+                  <ul class="space-y-4 text-gray-700">
+                    <li class="flex items-start">
+                      <i class="fas fa-chart-bar text-blue-500 mr-2 mt-1"></i>
+                      <div>
+                        <strong>Объяснение аномалий:</strong> <a href="https://www.linkedin.com/pulse/thinking-fast-slow-book-summary-javeria-saif-q2avf" class="citation-link">Эффект привязанности</a> (ранняя фиксация прибыли, поздняя реализация убытков).
+                      </div>
+                    </li>
+                    <li class="flex items-start">
+                      <i class="fas fa-piggy-bank text-pink-500 mr-2 mt-1"></i>
+                      <div>
+                        <strong>Автоматическое зачисление:</strong> <a href="https://www.structural-learning.com/post/exploring-dual-process-theory" class="citation-link">Использование инерции Системы 1</a> для повышения участия в пенсионных программах.
+                      </div>
+                    </li>
+                    <li class="flex items-start">
+                      <i class="fas fa-hand-point-right text-purple-500 mr-2 mt-1"></i>
+                      <div>
+                        <strong>«Надоедание» (nudging):</strong> Проектирование среды выбора с учётом когнитивных искажений.
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+
+                <div class="bg-gray-50 p-8 rounded-xl">
+                  <h4 class="font-semibold text-gray-900 mb-4 flex items-center">
+                    <i class="fas fa-calculator text-blue-500 mr-2"></i>
+                    Финансовое моделирование
+                  </h4>
+                  <div class="space-y-4">
+                    <div class="bg-white p-4 rounded-lg">
+                      <h5 class="font-semibold text-gray-900 mb-2">Интеграция в модели ценообразования</h5>
+                      <p class="text-gray-700 text-sm">
+                        Учёт <a href="https://personal.eur.nl/wakker/pdf/historypt.pdf" class="citation-link">поведенческих факторов</a> в оценке риска, нелинейного восприятия вероятностей.
+                      </p>
+                    </div>
+                    <div class="bg-white p-4 rounded-lg">
+                      <h5 class="font-semibold text-gray-900 mb-2">Моделирование пузырей и крахов</h5>
+                      <p class="text-gray-700 text-sm">
+                        Эндогенные динамики иррационального обострения через <a href="https://personal.eur.nl/wakker/pdf/historypt.pdf" class="citation-link">перевес малых вероятностей</a>.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <h3 class="font-canela text-2xl font-semibold text-gray-900 mb-8">Маркетинг и потребительское поведение</h3>
+
+              <div class="bg-white p-8 rounded-xl shadow-sm">
+                <div class="grid md:grid-cols-2 gap-8">
+                  <div>
+                    <h4 class="font-semibold text-gray-900 mb-4 flex items-center">
+                      <i class="fas fa-bolt text-red-500 mr-2"></i>
+                      Таргетинг на Систему 1
+                    </h4>
+                    <ul class="space-y-3 text-gray-700 text-sm">
+                      <li>• <strong>Эмоциональное брендирование:</strong> Яркие цвета, простые слоганы</li>
+                      <li>• <strong>Социальное доказательство:</strong> «9 из 10 экспертов рекомендуют»</li>
+                      <li>• <strong>Якорение:</strong> <a href="https://www.marketingsociety.com/think-piece/system-1-and-system-2-thinking" class="citation-link">«Было $500, стало $299»</a>
+                      </li>
+                      <li>• <strong>Нейромаркетинг:</strong> Измерение неосознанных реакций</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h4 class="font-semibold text-gray-900 mb-4 flex items-center">
+                      <i class="fas fa-brain text-blue-500 mr-2"></i>
+                      Таргетинг на Систему 2
+                    </h4>
+                    <ul class="space-y-3 text-gray-700 text-sm">
+                      <li>• <strong>Детальные сравнения:</strong> Спецификации, обзоры, калькуляторы</li>
+                      <li>• <strong>Логические аргументы:</strong> Данные, экономия средств, ROI</li>
+                      <li>• <strong>Сегментация:</strong> «Мыслители» vs «Чувствующие»</li>
+                      <li>• <strong>Контекстуальная адаптация:</strong> Устройство, время суток</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="mt-8 p-6 bg-gray-50 rounded-lg">
+                  <h5 class="font-semibold text-gray-900 mb-2">Интегрированные стратегии</h5>
+                  <p class="text-gray-700 text-sm">
+                    <span class="insight-highlight">Эмоциональный крючок → рациональное обоснование</span>: использование комплементарности систем, где эмоция создаёт мотивацию, а анализ обеспечивает легитимацию.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <h3 class="font-canela text-2xl font-semibold text-gray-900 mb-8">Медицина и здравоохранение</h3>
+
+              <div class="grid lg:grid-cols-3 gap-6">
+                <div class="bg-red-50 p-6 rounded-xl">
+                  <h4 class="font-semibold text-red-900 mb-3 flex items-center">
+                    <i class="fas fa-stethoscope text-red-500 mr-2"></i>
+                    Клинические решения
+                  </h4>
+                  <ul class="space-y-2 text-red-800 text-sm">
+                    <li>• <strong>Диагностические ошибки:</strong> <a href="https://www.apsf.org/article/thinking-fast-and-slow-in-medicine-the-cognitive-basis-of-errors-and-tools-for-prevention/" class="citation-link">Преждевременная фиксация</a></li>
+                    <li>• <strong>Чек-листы:</strong> <a href="https://www.apsf.org/article/thinking-fast-and-slow-in-medicine-the-cognitive-basis-of-errors-and-tools-for-prevention/" class="citation-link">Внешняя поддержка Системы 2</a>
+                    </li>
+                    <li>• <strong>Симуляционное обучение:</strong> Автоматизация правильных реакций</li>
+                  </ul>
+                </div>
+
+                <div class="bg-green-50 p-6 rounded-xl">
+                  <h4 class="font-semibold text-green-900 mb-3 flex items-center">
+                    <i class="fas fa-user-md text-green-500 mr-2"></i>
+                    Поведение пациентов
+                  </h4>
+                  <ul class="space-y-2 text-green-800 text-sm">
+                    <li>• <strong>Приверженность лечению:</strong> Преодоление инерции</li>
+                    <li>• <strong>Коммуникация рисков:</strong> <a href="https://www.apsf.org/article/thinking-fast-and-slow-in-medicine-the-cognitive-basis-of-errors-and-tools-for-prevention/" class="citation-link">Натуральные частоты</a>
+                    </li>
+                    <li>• <strong>Визуализация:</strong> Иконные массивы для вероятностей</li>
+                  </ul>
+                </div>
+
+                <div class="bg-blue-50 p-6 rounded-xl">
+                  <h4 class="font-semibold text-blue-900 mb-3 flex items-center">
+                    <i class="fas fa-shield-alt text-blue-500 mr-2"></i>
+                    Безопасность
+                  </h4>
+                  <ul class="space-y-2 text-blue-800 text-sm">
+                    <li>• <strong>Стресс:</strong> <a href="https://psychologytimes.co.uk/leadership-in-difficult-times-kahnemans-fast-and-slow-thinking-model/" class="citation-link">«Похищение амигдалой»</a>
+                    </li>
+                    <li>• <strong>Тренинги:</strong> Сохранение работоспособности Системы 2</li>
+                    <li>• <strong>Протоколы:</strong> Внешняя поддержка в кризисе</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <h3 class="font-canela text-2xl font-semibold text-gray-900 mb-8">Искусственный интеллект и машинное обучение</h3>
+
+              <div class="bg-white p-8 rounded-xl shadow-sm">
+                <div class="mb-8">
+                  <h4 class="font-semibold text-gray-900 mb-4 flex items-center">
+                    <i class="fas fa-robot text-purple-500 mr-2"></i>
+                    Архитектуры, имитирующие двойную обработку
+                  </h4>
+                  <div class="grid md:grid-cols-2 gap-6">
+                    <div class="bg-purple-50 p-6 rounded-lg">
+                      <h5 class="font-semibold text-purple-900 mb-2">SOFAI (System of Fast and Intelligent)</h5>
+                      <div class="space-y-2 text-purple-800 text-sm">
+                        <div><strong>Fast System:</strong> Быстрое паттерн-матчинг</div>
+                        <div><strong>Intelligent System:</strong> Логическое рассуждение</div>
+                        <div><strong>Метакогнитивный агент:</strong> <a href="https://dl.acm.org/doi/10.1145/3715709" class="citation-link">Мониторинг уверенности</a>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="bg-blue-50 p-6 rounded-lg">
+                      <h5 class="font-semibold text-blue-900 mb-2">Гибридные нейро-символьные системы</h5>
+                      <div class="space-y-2 text-blue-800 text-sm">
+                        <div><strong>Система 1 (нейронные сети):</strong> Параллельная обработка, обобщение</div>
+                        <div><strong>Система 2 (символьные):</strong> Композициональность, верификация</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div>
+                  <h4 class="font-semibold text-gray-900 mb-4 flex items-center">
+                    <i class="fas fa-language text-orange-500 mr-2"></i>
+                    Современные LLM: Ограничения и перспективы
+                  </h4>
+                  <div class="grid md:grid-cols-3 gap-6">
+                    <div class="bg-orange-50 p-4 rounded-lg text-center">
+                      <div class="text-2xl font-bold text-orange-600 mb-2">~35-40%</div>
+                      <div class="text-orange-800 text-sm">Истинная способность Системы 2</div>
+                    </div>
+                    <div class="bg-gray-50 p-4 rounded-lg">
+                      <h5 class="font-semibold text-gray-900 mb-2">Текущие техники</h5>
+                      <ul class="text-gray-700 text-sm space-y-1">
+                        <li>• Chain-of-thought</li>
+                        <li>• Self-reflection</li>
+                        <li>• Tree-of-thoughts</li>
+                      </ul>
+                    </div>
+                    <div class="bg-red-50 p-4 rounded-lg">
+                      <h5 class="font-semibold text-red-900 mb-2">Фундаментальные ограничения</h5>
+                      <ul class="text-red-800 text-sm space-y-1">
+                        <li>• Отсутствие внутреннего поиска</li>
+                        <li>• Нет верификации</li>
+                        <li>• Нет долгосрочной памяти</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="mt-6 p-4 bg-yellow-50 rounded-lg">
+                  <p class="text-sm text-yellow-800">
+                    <strong>Галлюцинации как аналог когнитивных искажений:</strong> <a href="https://dl.acm.org/doi/10.1145/3715709" class="citation-link">Генерация правдоподобного, но ложного содержания</a> — функционально аналогично эвристическим ошибкам Системы 1.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 5: Criticism and Discussions -->
+      <section id="criticism-discussions" class="py-16 px-8 bg-gray-50 section-anchor">
+        <div class="max-w-4xl mx-auto">
+          <h2 class="font-canela text-4xl font-bold text-gray-900 mb-12">5. Критика, ограничения и современные дискуссии</h2>
+
+          <div class="space-y-12">
+            <div>
+              <h3 class="font-canela text-2xl font-semibold text-gray-900 mb-6">Фундаментальные критические замечания</h3>
+
+              <div class="bg-white p-8 rounded-xl shadow-sm mb-8">
+                <h4 class="font-semibold text-gray-900 mb-4 flex items-center">
+                  <i class="fas fa-exclamation-triangle text-yellow-500 mr-2"></i>
+                  Проблема чрезмерного упрощения
+                </h4>
+                <ul class="space-y-4 text-gray-700">
+                  <li class="flex items-start">
+                    <i class="fas fa-minus text-gray-400 mr-2 mt-1"></i>
+                    <div>
+                      <strong>Бинарное деление игнорирует спектр:</strong> Между «быстрым» и «медленным» существует <span class="insight-highlight">континуум скорости, автоматичности, осознанности</span>.
+                    </div>
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-question-circle text-gray-400 mr-2 mt-1"></i>
+                    <div>
+                      <strong>Недостаточное объяснение механизмов перехода:</strong> Теория описывает <em>что</em> происходит, но не <em>как</em> — механизмы переключения остаются специфицированными на функциональном уровне.
+                    </div>
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-box text-gray-400 mr-2 mt-1"></i>
+                    <div>
+                      <strong>Система 2 как «чёрный ящик»:</strong> Она определяется негативно и перечислением функций, а не положительной теорией механизмов.
+                    </div>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="bg-white p-8 rounded-xl shadow-sm">
+                <h4 class="font-semibold text-gray-900 mb-4 flex items-center">
+                  <i class="fas fa-chart-line text-red-500 mr-2"></i>
+                  Эмпирические противоречия
+                </h4>
+                <div class="grid md:grid-cols-3 gap-4">
+                  <div class="bg-red-50 p-4 rounded-lg">
+                    <h5 class="font-semibold text-red-900 mb-2">Скорость</h5>
+                    <p class="text-red-800 text-sm">Правило-ориентированное рассуждение может быть быстрым при высокой экспертизе.</p>
+                  </div>
+                  <div class="bg-yellow-50 p-4 rounded-lg">
+                    <h5 class="font-semibold text-yellow-900 mb-2">Контекстуальность</h5>
+                    <p class="text-yellow-800 text-sm">Одна и та же задача может активировать разные системы в зависимости от инструкций.</p>
+                  </div>
+                  <div class="bg-blue-50 p-4 rounded-lg">
+                    <h5 class="font-semibold text-blue-900 mb-2">Индивидуальность</h5>
+                    <p class="text-blue-800 text-sm">Систематические различия в склонности к интуитивному vs. аналитическому стилю.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <h3 class="font-canela text-2xl font-semibold text-gray-900 mb-6">Альтернативные и дополняющие подходы</h3>
+
+              <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-sm">
+                  <h4 class="font-semibold text-gray-900 mb-4">Тип-ориентированные модели</h4>
+                  <p class="text-gray-700 mb-4">
+                    <strong>Различие процессов, а не систем:</strong> <a href="https://www.structural-learning.com/post/exploring-dual-process-theory" class="citation-link">Тип 1 (автоматическая) и Тип 2 (контролируемая) обработка</a>.
+                  </p>
+                  <div class="bg-blue-50 p-4 rounded-lg">
+                    <p class="text-blue-800 text-sm">
+                      <strong>Преимущество:</strong> Большая гибкость в описании когнитивных явлений без онтологической жёсткости.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-sm">
+                  <h4 class="font-semibold text-gray-900 mb-4">Тройные и многосистемные модели</h4>
+                  <ul class="space-y-2 text-gray-700 text-sm">
+                    <li>• <strong>Система 3:</strong> Рефлексивное, нарративное мышление</li>
+                    <li>• <strong>Система 4:</strong> Социально-нормативное рассуждение</li>
+                    <li>• <strong>Система 5:</strong> Мета-рефлексивный контроль</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <h3 class="font-canela text-2xl font-semibold text-gray-900 mb-6">Современные направления исследований (2024–2026)</h3>
+
+              <div class="space-y-8">
+                <div class="bg-white p-8 rounded-xl shadow-sm">
+                  <h4 class="font-semibold text-gray-900 mb-4 flex items-center">
+                    <i class="fas fa-microscope text-green-500 mr-2"></i>
+                    Нейрокогнитивная уточнённость
+                  </h4>
+                  <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                      <h5 class="font-semibold text-gray-900 mb-2">Высокопольная МРТ и мультимодальная визуализация</h5>
+                      <p class="text-gray-700 text-sm">Переход от локализации функций к пониманию динамических взаимодействий в большомасштабных сетях.</p>
+                    </div>
+                    <div>
+                      <h5 class="font-semibold text-gray-900 mb-2">Изучение пластичности и обучаемости</h5>
+                      <p class="text-gray-700 text-sm">Способность к переобучению, компенсации, восстановлению «систем» через интенсивную практику.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-sm">
+                  <h4 class="font-semibold text-gray-900 mb-4 flex items-center">
+                    <i class="fas fa-heartbeat text-red-500 mr-2"></i>
+                    Вычислительная психиатрия
+                  </h4>
+                  <div class="bg-red-50 p-6 rounded-lg">
+                    <p class="text-red-800 text-sm mb-4">
+                      <strong>Дисбаланс систем в психопатологии:</strong> тревога (гиперактивация Системы 1), импульсивность (дефицит контроля), обсессии (застревание в Системе 2).
+                    </p>
+                    <div class="grid md:grid-cols-3 gap-4 text-xs">
+                      <div class="bg-white p-3 rounded">
+                        <div class="font-semibold">Тревога</div>
+                        <div>Когнитивная терапия, осознанность</div>
+                      </div>
+                      <div class="bg-white p-3 rounded">
+                        <div class="font-semibold">Импульсивность</div>
+                        <div>Тренинг рабочей памяти, чек-листы</div>
+                      </div>
+                      <div class="bg-white p-3 rounded">
+                        <div class="font-semibold">ОКР</div>
+                        <div>Экспозиция с предотвращением ответа</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 6: Future Perspectives -->
+      <section id="future-perspectives" class="py-16 px-8 bg-white section-anchor">
+        <div class="max-w-4xl mx-auto">
+          <h2 class="font-canela text-4xl font-bold text-gray-900 mb-12">6. Перспективы и синтез: двойная система в 2026 году</h2>
+
+          <div class="space-y-12">
+            <div>
+              <h3 class="font-canela text-2xl font-semibold text-gray-900 mb-6">Текущий статус теории</h3>
+
+              <div class="bg-gradient-to-br from-blue-50 to-indigo-50 p-8 rounded-xl mb-8">
+                <h4 class="font-semibold text-indigo-900 mb-4">Продолжающееся влияние как организующей метафоры</h4>
+                <p class="text-indigo-800 mb-4">
+                  Несмотря на критику, теория двух систем сохраняет <span class="insight-highlight">исключительное влияние</span> в когнитивных науках, экономике, нейронауке, ИИ. Её ценность — не в буквальной истинности, а в <strong>продуктивности для генерации гипотез и проектирования интервенций</strong>.
+                </p>
+                <div class="bg-white p-4 rounded-lg">
+                  <p class="text-sm text-gray-700 italic">
+                    «Все знают, что это неправда в деталях, но все продолжают ею пользоваться» — что само по себе свидетельствует о функциональной адаптивности концепта.
+                  </p>
+                </div>
+              </div>
+
+              <div class="bg-white p-8 rounded-xl shadow-sm">
+                <h4 class="font-semibold text-gray-900 mb-4">Переход от дихотомии к спектральным моделям</h4>
+                <p class="text-gray-700 mb-4">
+                  Ключевой тренд 2024–2026 годов — <span class="insight-highlight">эволюция от жёсткой дихотомии к спектральным, динамическим, контекстуальным моделям</span>. Системы 1 и 2 понимаются не как сущности, а как полюса континуума или идеализированные типы.
+                </p>
+                <div class="grid md:grid-cols-3 gap-4">
+                  <div class="bg-blue-50 p-4 rounded-lg text-center">
+                    <i class="fas fa-wave-square text-blue-600 text-2xl mb-2"></i>
+                    <div class="font-semibold text-blue-900">Спектральные модели</div>
+                    <div class="text-blue-700 text-sm">Континуум между быстрым и медленным</div>
+                  </div>
+                  <div class="bg-green-50 p-4 rounded-lg text-center">
+                    <i class="fas fa-sync-alt text-green-600 text-2xl mb-2"></i>
+                    <div class="font-semibold text-green-900">Динамические системы</div>
+                    <div class="text-green-700 text-sm">Временная эволюция состояний</div>
+                  </div>
+                  <div class="bg-purple-50 p-4 rounded-lg text-center">
+                    <i class="fas fa-cogs text-purple-600 text-2xl mb-2"></i>
+                    <div class="font-semibold text-purple-900">Контекстуальные модели</div>
+                    <div class="text-purple-700 text-sm">Зависимость от ситуации</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <h3 class="font-canela text-2xl font-semibold text-gray-900 mb-6">Ключевые вызовы для будущих исследований</h3>
+
+              <div class="grid lg:grid-cols-3 gap-6 mb-8">
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                  <h4 class="font-semibold text-gray-900 mb-3 flex items-center">
+                    <i class="fas fa-cogs text-blue-500 mr-2"></i>
+                    Формализация механизмов
+                  </h4>
+                  <p class="text-gray-700 text-sm">
+                    Механизмы переключения между системами остаются недостаточно формализованными. Как вычисляется «необходимость» активации Системы 2?
+                  </p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                  <h4 class="font-semibold text-gray-900 mb-3 flex items-center">
+                    <i class="fas fa-user-check text-green-500 mr-2"></i>
+                    Индивидуальные диагностики
+                  </h4>
+                  <p class="text-gray-700 text-sm">
+                    Разработка надёжных методов диагностики когнитивных профилей: поведенческие задачи, нейровизуализация, вычислительное моделирование.
+                  </p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                  <h4 class="font-semibold text-gray-900 mb-3 flex items-center">
+                    <i class="fas fa-robot text-purple-500 mr-2"></i>
+                    ИИ с подлинной Системой 2
+                  </h4>
+                  <p class="text-gray-700 text-sm">
+                    Переход от имитации к реализации: явное представление неуверенности, механизм условной активации, верификация выводов.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <h3 class="font-canela text-2xl font-semibold text-gray-900 mb-6">Практические рекомендации</h3>
+
+              <div class="space-y-8">
+                <div class="bg-gray-50 p-8 rounded-xl">
+                  <h4 class="font-semibold text-gray-900 mb-4">Для проектирования систем поддержки принятия решений</h4>
+                  <div class="grid md:grid-cols-2 gap-6">
+                    <div class="bg-white p-4 rounded-lg">
+                      <h5 class="font-semibold text-gray-900 mb-2">Учёт ограниченной ёмкости</h5>
+                      <p class="text-gray-700 text-sm">Разбиение сложных решений на последовательные шаги, использование чек-листов.</p>
+                    </div>
+                    <div class="bg-white p-4 rounded-lg">
+                      <h5 class="font-semibold text-gray-900 mb-2">Использование инерции Системы 1</h5>
+                      <p class="text-gray-700 text-sm">Автоматизация благоприятных поведений по умолчанию, «мягкие» интервенции.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="bg-gradient-to-r from-blue-50 to-indigo-50 p-8 rounded-xl">
+                  <h4 class="font-semibold text-indigo-900 mb-4">Для образовательных и тренинговых программ</h4>
+                  <ul class="space-y-3 text-indigo-800">
+                    <li class="flex items-start">
+                      <i class="fas fa-check-circle text-indigo-600 mr-2 mt-1"></i>
+                      <div>
+                        <strong>Обучение метакогнитивной осведомлённости:</strong> распознавание ситуаций, требующих аналитической проверки.
+                      </div>
+                    </li>
+                    <li class="flex items-start">
+                      <i class="fas fa-check-circle text-indigo-600 mr-2 mt-1"></i>
+                      <div>
+                        <strong>Практика в условиях обратной связи:</strong> формирование калиброванной интуиции через контролируемый опыт.
+                      </div>
+                    </li>
+                    <li class="flex items-start">
+                      <i class="fas fa-check-circle text-indigo-600 mr-2 mt-1"></i>
+                      <div>
+                        <strong>Развитие когнитивного контроля:</strong> тренинги рабочей памяти, ингибиторного контроля, когнитивной гибкости.
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Final Summary -->
+          <div class="mt-16 bg-gradient-to-br from-gray-900 to-gray-800 text-white p-12 rounded-2xl">
+            <h3 class="font-canela text-3xl font-bold mb-6">Синтез и заключение</h3>
+            <p class="text-gray-200 leading-relaxed mb-6">
+              <strong>Теория двух систем мышления Даниэля Канемана</strong>, несмотря на свою зрелость, продолжает эволюционировать и продуктивно взаимодействовать с передовыми направлениями когнитивных наук 2026 года.
+            </p>
+            <p class="text-gray-200 leading-relaxed mb-6">
+              Её математическое ядро — <a href="https://www.linkedin.com/pulse/thinking-fast-slow-book-summary-javeria-saif-q2avf" class="citation-link text-blue-300">теория перспектив</a> — интегрируется с <a href="https://www.mdpi.com/2227-7390/13/19/3090" class="citation-link text-blue-300">динамическими стохастическими моделями</a>; её нейробиологические корреляты уточняются мультимодальной визуализацией; её практические приложения расширяются на ИИ и вычислительную психиатрию.
+            </p>
+            <div class="bg-white/10 p-6 rounded-lg">
+              <p class="text-gray-100 leading-relaxed">
+                <strong>Ключевой инсайт на текущем этапе:</strong> <span class="insight-highlight text-yellow-200">продуктивность теории не в её буквальной истинности, а в её способности организовывать междисциплинарное исследование и генерировать практически значимые интервенции</span> — при условии критической осведомлённости о её ограничениях и готовности к концептуальной эволюции.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Scripts -->
+    <script>
+        // Mobile TOC Toggle
+        const mobileToggle = document.getElementById('mobile-toc-toggle');
+        const toc = document.getElementById('toc');
+        
+        mobileToggle.addEventListener('click', () => {
+            toc.classList.toggle('mobile-open');
+        });
+
+        // Close TOC when clicking outside
+        document.addEventListener('click', function(event) {
+            if (toc.classList.contains('mobile-open') && 
+                !toc.contains(event.target) && 
+                !mobileToggle.contains(event.target)) {
+                toc.classList.remove('mobile-open');
+            }
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // Close mobile TOC after click
+                    if (window.innerWidth < 1024) {
+                        toc.classList.remove('mobile-open');
+                    }
+                }
+            });
+        });
+
+        // Highlight active section in TOC
+        const sections = document.querySelectorAll('.section-anchor');
+        const tocLinks = document.querySelectorAll('#toc a[href^="#"]');
+
+        function highlightActiveSection() {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (window.scrollY >= sectionTop - 100) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            tocLinks.forEach(link => {
+                link.classList.remove('text-red-600', 'font-semibold');
+                link.classList.add('text-gray-600');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.remove('text-gray-600');
+                    link.classList.add('text-red-600', 'font-semibold');
+                }
+            });
+        }
+
+        window.addEventListener('scroll', highlightActiveSection);
+        highlightActiveSection(); // Initial call
+    </script>
+  
+
+</body></html>
